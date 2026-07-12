@@ -55,6 +55,10 @@ This project focuses on performing a security assessment of the OWASP Juice Shop
 * Security Reporting
 * HTTP Protocol Analysis
 
+  ## Project Report
+
+[View Full Project Report](./Web_Application_Penetration_Testing_Report.pdf)
+
 ## Author
 
 Mohan Sai.Ande
